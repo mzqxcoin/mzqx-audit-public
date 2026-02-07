@@ -1,12 +1,13 @@
 # MZQX Protocol Verification
 
-## Overview
-This repository mirrors on-chain state transitions of the MZQX sovereign protocol.
+## Purpose
+This repository contains verifiable on-chain data for the MZQX sovereign financial protocol.
 
 ## Contents
-- [`verification/transactions.csv`](verification/transactions.csv) – Burn transaction record
-- [`supply/verified_supply.md`](supply/verified_supply.md) – Token supply verification
-- `security/` – Security analysis (pending)
+- `verification/transactions.csv` – Recorded on-chain state transitions
+- `supply/verified_supply.md` – Token supply analysis based on chain data
 
-## Philosophy
-Transparency through verification, not declaration.
+## Verification Philosophy
+
+---
+*Transparency through verification, not announcement.*
